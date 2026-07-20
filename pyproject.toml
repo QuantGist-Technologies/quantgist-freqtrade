@@ -23,7 +23,7 @@ classifiers = [
     "Topic :: Office/Business :: Financial",
 ]
 dependencies = [
-    "quantgist>=0.1.0",
+    "quantgist>=0.4.0",
 ]
 
 [project.optional-dependencies]
